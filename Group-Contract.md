@@ -4,7 +4,7 @@
 * Petter Edvardsen
 * Even Haslerud
 * Jørgen Finsveen
-* Håvard B.Vestbø
+* Håvard Hetland Vestbø
 * Ole Kristian Dvergsdal
 
 ## Roles and task distribution
