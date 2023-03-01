@@ -1,4 +1,4 @@
-# Contract for group 10
+# Contract for Group 19
 
 ## Group members:
 * Petter Edvardsen
