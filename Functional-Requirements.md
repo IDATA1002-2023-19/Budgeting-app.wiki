@@ -2,10 +2,6 @@
 
 Below is a list of the functional requirements that the proposed solution should be following:
 
-# Functional Requirements
-
-Below is a list of the functional requirements that the proposed solution should be following:
-
 * User Registration:  The first step is to allow users to create accounts themselves. This can be done through username and password.
 
 * Dashboard: Once the user has registered, they should be taken to a dashboard that provides a snapshot of their financial situation. This dashboard should display the user's total income, expenses, savings, and net worth.
