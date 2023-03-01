@@ -12,8 +12,6 @@ Below it is a list of the functional requirements that the proposed solution sho
 
 * Track due dates for bills
 
-* Share life costs with partners or flatmates
-
 ## Core Features
 
 ### User profile all account details
