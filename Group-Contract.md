@@ -4,7 +4,8 @@
 * Petter Edvardsen
 * Even Haslerud
 * Jørgen Finsveen
-* Oskar Lothe
+* Håvard B.Vestbø
+* Ole Kristian Dvergsdal
 
 ## Roles and task distribution
 Since we are missing a group member which is expected to return by February, the different positions and whom to fill them will not be decided yet. In the meantime, the other group members may be elected to fill these roles temporary.
@@ -58,8 +59,3 @@ Presence.
 ## Violation of terms
 Should a group member violate the terms of this contract, the member will receive either a verbal or a written warning. The circumstances for the violations will determine whether the member will receive just one or several warnings. Should the group member who violates the terms not improve after one or several warnings, the rest of the group may discuss whether the member in question are to be expelled from the group.
 If a group member is considered for expulsion, the member in question will be allowed to present justification for the behavior which the member is being accused of. The remaining members of the group will consider whether the member should be given a new chance or not.
-
-
-## Agreements to the terms
-
-<img width="569" alt="Skjermbilde 2023-01-28 kl  12 08 36" src="https://user-images.githubusercontent.com/44703456/215263344-3eaf944c-345a-4d0b-9429-01b0682564e5.png">
