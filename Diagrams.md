@@ -4,4 +4,5 @@
 
 # Use case diagram
 
-![Notat_1 _mar _2023](https://user-images.githubusercontent.com/101704813/222141215-5787e562-2972-48f1-aebb-812eb0efad80.jpg)
+![bilde](https://user-images.githubusercontent.com/99326286/222141271-e5d9d0e9-b082-46d8-92e1-9952847e8af4.png)
+
