@@ -8,14 +8,14 @@
 * Ole Kristian Dvergsdal
 
 ## Roles and task distribution
-* Team leader
-  * Calls in for meetings, brings the team together, represents the group, communicates with the teacher 
-* Documentation manager 
-  * Coordinates the documentation throughout the project as well as making sure everything is organized
-* Quality control 
+* Team leader - Jørgen Finsveen
+  * Calls in for meetings, brings the team together, represents the group, and communicates with the teacher. 
+* Documentation manager - Even Haslerud
+  * Coordinates the documentation throughout the project as well as making sure everything is organized.
+* Quality control - Petter Edvardsen
   * Responsible for software testing, refactoring, and overall quality of the source code
-* Architect 
-  * Designs the structure of the application, as well as for connection between back-end, front-end and other components of the application
+* Architect - Håvard Hetland Vestbø (front-end), Ole Kristian Dvergsdal (back-end)
+  * Designs the structure of the application, as well as for the connection between back-end, front-end and other components of the application
 
 Even though a group member will be assigned to be the head figure for these positions, the group members are expected to work as a team and partake in all areas.
 
