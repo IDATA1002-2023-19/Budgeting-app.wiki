@@ -20,10 +20,6 @@ As in any app, users need to be able to access and change their account details.
 
 The process should be fast and convenient, but it cannot compromise security, as we’re dealing with confidential information and will provide synchronization with bank accounts.
 
-### Secure and convenient passcode
-
-Some of the most popular access methods include pincode.
-
 ### Manage categories
 
 Manage spending and income categories like house, food, travel, etc. Search and filter transactions by category.
