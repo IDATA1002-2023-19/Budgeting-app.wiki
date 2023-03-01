@@ -26,10 +26,6 @@ The process should be fast and convenient, but it cannot compromise security, as
 
 Some of the most popular access methods include pin, fingerprint, and SMS authentication.
 
-### Linking to bank accounts and credit cards
-
-As mentioned above, security is a key factor here.
-
 ### Manage categories
 
 Manage spending and income categories like house, food, travel, etc. Search and filter transactions by category.
