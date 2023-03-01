@@ -1,29 +1,17 @@
 # Functional Requirements
 
-Below it is a list of the functional requirements that the proposed solution should be following:
+Below is a list of the functional requirements that the proposed solution should be following:
 
-* Make sure they are prepared for the upcoming predictable costs, such as house expenses, mortgage, and taxes.
+# Functional Requirements
 
-* Get ready for extra expenses like holidays or buying school books
+Below is a list of the functional requirements that the proposed solution should be following:
 
-* Save toward financial goals like buying a car, organizing a wedding, or going for a tropical vacation.
+* User Registration:  The first step is to allow users to create accounts themselves. This can be done through username and password.
 
-* Track due dates for bills
+* Dashboard: Once the user has registered, they should be taken to a dashboard that provides a snapshot of their financial situation. This dashboard should display the user's total income, expenses, savings, and net worth.
 
-## Core Features
+* Budget Creation: Users should be able to create budgets for different categories of expenses, such as housing, transportation, food, entertainment, etc. They should be able to set budget limits, as well as start and end dates for each budget.
 
-### User profile all account details
+* Expense Tracking: The app should allow users to track their expenses against their budgets. Users should be able to add individual transactions, categorize them, and assign them to the appropriate budget categories.
 
-As in any app, users need to be able to access and change their account details.
-
-### Account creation and user authorization
-
-The process should be fast and convenient, but it cannot compromise security, as we’re dealing with confidential information and will provide synchronization with bank accounts.
-
-### Manage categories
-
-Manage spending and income categories like house, food, travel, etc. Search and filter transactions by category.
-
-### Track multiple bank accounts
-
-These days people rarely use one bank provider — they need third-party apps to have control over their entire financial situation.
+* Data Security: Username and password
