@@ -1,5 +1,3 @@
-# Functional Requirements
-
 Below is a list of the functional requirements that the proposed solution should be following:
 
 * User Registration:  The first step is to allow users to create accounts themselves. This can be done through username and password.
