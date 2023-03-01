@@ -9,7 +9,7 @@
   * Petter Edvardsen
   * Even Haslerud
   * Ole Kristian Dvergsdal
-  * Håvard B.Vestbø
+  * Håvard Hetland Vestbø
 * Agenda:
   * Wireframes and documentation
   * System architecture
