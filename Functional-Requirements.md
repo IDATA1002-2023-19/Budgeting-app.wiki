@@ -8,8 +8,6 @@ Below it is a list of the functional requirements that the proposed solution sho
 
 * Save toward financial goals like buying a car, organizing a wedding, or going for a tropical vacation.
 
-* Track their spending on a daily basis to see how much of their weekly/monthly budget they have left and how it changes after each purchase.
-
 * Track due dates for bills
 
 ## Core Features
