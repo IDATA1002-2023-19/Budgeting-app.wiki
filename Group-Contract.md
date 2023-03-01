@@ -8,7 +8,6 @@
 * Ole Kristian Dvergsdal
 
 ## Roles and task distribution
-Since we are missing a group member which is expected to return by February, the different positions and whom to fill them will not be decided yet. In the meantime, the other group members may be elected to fill these roles temporary.
 * Team leader
   * Calls in for meetings, brings the team together, represents the group, communicates with the teacher 
 * Documentation manager 
