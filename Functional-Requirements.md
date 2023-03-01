@@ -24,7 +24,7 @@ The process should be fast and convenient, but it cannot compromise security, as
 
 ### Secure and convenient passcode
 
-Some of the most popular access methods include pin, fingerprint, and SMS authentication.
+Some of the most popular access methods include pincode.
 
 ### Manage categories
 
